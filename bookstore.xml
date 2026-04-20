@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<bookstore1 xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="b1.xsd">
+    <book>
+        <title>A</title>
+        <author>B</author>
+        <price>5</price>
+    </book>
+</bookstore1>
